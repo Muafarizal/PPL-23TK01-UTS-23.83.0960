@@ -1,5 +1,6 @@
 # PPL-23TK01-UTS-23.83.0960
-# 🤖 THE ULTIMATE AFK BOT
+# 🤖 THE ULTIMATE AFK BOT 
+# MUAFA RIZAL RAUF (23.83.0960)
 > **Automated System Control based on Zigzag Logic**
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat&logo=python)

@@ -8,7 +8,9 @@
 
 **The Ultimate AFK Bot** adalah skrip otomasi Python yang dirancang untuk mensimulasikan aktivitas pengguna (*User Activity Simulation*). Program ini dikembangkan dari logika dasar **Perulangan Linear (Zigzag Loop)** yang dimanipulasi untuk mengontrol input sistem operasi secara dinamis.
 
-![Screenshot Demo](screenshot.png)
+![Screenshot Demo](ss1.png)
+![Screenshot Demo](ss2.png)
+![Screenshot Demo](ss3.png)
 *(Screenshot program saat berjalan)*
 
 ---
@@ -37,11 +39,4 @@ Skrip ini menjalankan **3 tugas otomasi** sekaligus dalam satu siklus *loop*:
 
 ---
 
-## 🛠️ INSTALASI & PERSIAPAN
 
-Pastikan Anda sudah menginstall **Python 3.x**.
-
-**1. Clone Repository**
-```bash
-git clone [https://github.com/username-anda/afk-bot.git](https://github.com/username-anda/afk-bot.git)
-cd afk-bot
